@@ -44,5 +44,20 @@ Integration with local nurseries, farms, and organizations to promote their prod
 Integration with weather APIs to provide accurate local climate data, enabling users to make informed decisions about planting schedules, watering needs, and crop suitability.
 
 
+--- 
+
+## Project Architecture:
+
+When building the GreenThumb Project we followed Layered architecture, ensuring separation of concerns and maintainability. The main components include:
+
+
+1. Database: MySQL was used to handle data storing and manipulation.
+2. Backend: Built using express.js 
+3. External APIs : weather forcast API 
+--- 
+
+
+ 
+   
 
 
