@@ -1,15 +1,18 @@
-# Welcome to the newAdvanced Wiki!
+# GreenThumb NewAdvanced wiki
 
-GreenThumb is a platform designed to promote urban gardening, sustainable living, and community-driven food production. It serves as a hub for individuals, communities, and organizations to collaborate, share knowledge, and access resources related to urban gardening and sustainable living practices.
 
-## Contents
-- [Mission and Goals](Mission-and-Goals)
-- [Application Requirements](Application-Requirements)
-- [Project Requirements](Project-Requirements)
-- [Application Description](Application-Description)
-- [Mandatory Features](Mandatory-Features)
-- [Additional Features](Additional-Features)
-- [Project Development Process](Project-Development-Process)
-- [Motivation for Choices](Motivation-for-Choices)
-- [Conclusion](Conclusion)
+** Growing bonds among communities one plant at a time**
+
+---
+
+## Overview
+
+The GreenThumb system is a RESTful API project built with Nodejs(Express.js) framework. 
+It is the basic structure backend, that provides various API endpoints for interacting with the system, from creating accounts, to handling tasks and gardening events.
+
+The platform provides a community interface to sustainable gardening, resource sharing, and organizing events to gather volunteers. 
+
+---
+
+
 
