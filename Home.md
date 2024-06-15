@@ -55,9 +55,21 @@ When building the GreenThumb Project we followed Layered architecture, ensuring 
 2. Backend: Built using express.js 
 3. External APIs : weather forcast API 
 --- 
-
-
  
+
+## Project Development Process:
+
+* Planning and Analysis Initial planning and analysis phase to define project scope, requirements, and objectives.
+
+* Design and Architecture Designing the architecture of the application, including database schema, API endpoints, and integration points.
+
+* Implementation Development of the backend API using Node.js and Express framework.
+
+* Testing and Debugging Comprehensive testing and debugging to ensure functionality and reliability of the API.
+
+---
+
+
    
 
 
